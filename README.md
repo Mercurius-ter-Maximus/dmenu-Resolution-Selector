@@ -2,7 +2,7 @@
 
 A lightweight, portable Wayland display resolution and refresh rate switcher built for dmenu-compatible launchers.
 
-Designed for minimal Wayland compositors (such as Niri, Hyprland, Sway, and River) that lack integrated GUI control centers, `dmenu-Resolution-Selector` provides a keyboard-driven interface to switch display modes.
+Designed for minimal Wayland compositors (such as Umbriel, Niri, Hyprland, MangoWM, and Sway) that lack integrated GUI control centers, `dmenu-Resolution-Selector` provides a keyboard-driven interface to switch display modes.
 
 ![Resolution Selection Menu](assets/menu-resolutions.png)
 
